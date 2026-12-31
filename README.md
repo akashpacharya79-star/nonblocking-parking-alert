@@ -2,7 +2,7 @@
 
 A rewrite of the Level 1 Parking Distance Alert so that nothing in `loop()` blocks and timing stays accurate. Built for Arduino Uno and simulated in Tinkercad Circuits.
 
-**Tinkercad simulation:** 
+**Tinkercad simulation:** https://www.tinkercad.com/things/hts6NKsNc8I-level-2-non-blocking-parking-distance-simple-circuit
 
 
 
